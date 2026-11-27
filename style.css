@@ -3,7 +3,7 @@
 h1,h2,h3,.logo{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin:0 0 .4em}
 h1{font-size:clamp(2.4rem,9vw,4.5rem);line-height:1}h2{font-size:1.7rem}
 header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--bg);z-index:5;flex-wrap:wrap;gap:8px}
-.logo{font-size:1.4rem;font-weight:800;color:var(--ink);text-decoration:none}.logo b{color:var(--red)}
+.logo{font-size:1.25rem;font-weight:800;color:var(--ink);text-decoration:none}.logo b{color:var(--red)}
 nav a,nav button{margin-left:14px;color:var(--ink);font:500 .95rem 'DM Sans';background:none;border:0;cursor:pointer;text-decoration:none;padding:0}
 nav a:hover,nav button:hover{color:var(--red)}
 main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}section{margin:40px 0}
