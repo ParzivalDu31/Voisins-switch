@@ -30,3 +30,8 @@ footer{text-align:center;padding:24px;color:var(--mut);font-size:.85rem;border-t
 .profit{font:800 clamp(3rem,16vw,6rem)/1 'Bricolage Grotesque';color:#1f9d55}
 .bar{height:16px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:#1f9d55}
 .btn.big{background:#1f9d55;border-color:#1f9d55;color:#fff;font-size:1.1rem;padding:14px 28px}
+img{max-width:100%;height:auto}
+.detail>*{min-width:0}
+.detail img{width:100%;max-width:460px;aspect-ratio:1;object-fit:cover;height:auto}
+.detail{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.game img{height:auto}
